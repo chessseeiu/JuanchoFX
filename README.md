@@ -1,9 +1,7 @@
 # JuanchoFX
 name: Build JuanchoFX
 
-on:
-  workflow_dispatch:
-  push:
+on: [push, workflow_dispatch]
 
 jobs:
   build:
